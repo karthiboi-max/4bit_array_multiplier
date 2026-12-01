@@ -1,0 +1,29 @@
+Information: The command 'report_placement' cleared the undo history. (UNDO-016)
+****************************************
+Report : report_placement
+Design : array_multiplier_4bit
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 14:11:25 2026
+****************************************
+  ==================
+  Note: Including violations of fixed cells or between fixed pairs of cells. 
+        To ignore violations of / between fixed cells, enable -ignore_fixed. 
+  ==================
+
+  Wire length report (all)
+  ==================
+  wire length in design array_multiplier_4bit: 207.011 microns.
+  wire length in design array_multiplier_4bit (see through blk pins): 207.011 microns.
+
+  Physical hierarchy violations report
+  ====================================
+  Violations in design array_multiplier_4bit:
+     0 cells have placement violation.
+
+  Voltage area violations report
+  ====================================
+  Voltage area placement violations in design array_multiplier_4bit:
+     0 cells placed outside the voltage area which they belong to.
+
+Information: Default error view array_multiplier_4bit_dpplace.err is created in GUI error browser. (DPP-054)
+1

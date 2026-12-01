@@ -1,0 +1,54 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : array_multiplier_4bit
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 14:11:26 2026
+****************************************
+Information: Activity for scenario WORST was cached, no propagation required. (POW-005)
+Mode: WORST
+Corner: WORST
+Scenario: WORST
+Voltage: 0.71
+Temperature: 125.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1pF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+Warning: Power table extrapolation (extrapolation mode) for port X on cell ctmTdsLR_1_82 for parameter Cout. Lowest table value = 0.001000, highest table value = 0.159000, value = 0.000604 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port X on cell ctmi_48 for parameter Cout. Lowest table value = 0.001000, highest table value = 0.169800, value = 0.000723 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port X on cell ctmi_62 for parameter Cout. Lowest table value = 0.001000, highest table value = 0.159000, value = 0.000815 (POW-046)
+
+  Cell Internal Power    = 3.68e+05 pW ( 13.6%)
+  Net Switching Power    = 2.33e+06 pW ( 86.4%)
+Total Dynamic Power      = 2.70e+06 pW (100.0%)
+
+Cell Leakage Power       = 3.13e+06 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                 0.00e+00               0.00e+00               1.44e-10               1.44e-10    (  0.0%)         
+clock_network             0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+register                  0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             3.68e+05               2.33e+06               3.13e+06               5.84e+06    (100.0%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     3.68e+05 pW            2.33e+06 pW            3.13e+06 pW            5.84e+06 pW
+1

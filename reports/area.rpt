@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : array_multiplier_4bit
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 14:11:25 2026
+****************************************
+
+Number of ports:                           18
+Number of nets:                            54
+Number of cells:                           37
+Number of combinational cells:             37
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                          1
+Number of references:                      15
+
+Combinational area:                     16.96
+Buf/Inv area:                            0.18
+Noncombinational area:                   0.00
+Macro/Black Box area:                    0.00
+
+Total cell area:                        16.96
+1
